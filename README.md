@@ -1,16 +1,42 @@
-# pdf_viewer
+simple PDF Viewer with Dynamic Navigation
+A cross-platform desktop and mobile PDF viewer application built using Flutter. The application features an advanced multi-pane layout featuring an interactive side panel for chapter outline navigation, custom page rendering, and an intuitive user interface.
 
-A new Flutter project.
+🚀 Key Features
+Dynamic Document Loading: Easily select and open any local PDF file using a native system file picker.
 
-## Getting Started
+State Management with Riverpod: Implements clean, reactive state management using flutter_riverpod to handle document states, chapter outlines, and UI view toggles seamlessly.
 
-This project is a starting point for a Flutter application.
+Interactive Chapter Navigation: A dedicated, collapsible sidebar designed to parse and display nested document structures and bookmarks for rapid document skimming.
 
-A few resources to get you started if this is your first Flutter project:
+High-Performance Rendering: Utilizes advanced rendering techniques via pdfrx for smooth, low-memory zoom and scroll experiences.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Cross-Platform File System Interaction: Securely handles local application directories and cached files across operating systems.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+🛠️ Architecture & Technical Stack
+The project adheres to clean code practices and modular UI patterns, keeping UI layout layers strictly separated from document processing states.
+
+Core Dependencies
+YAML
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management & Architectural Layer
+  flutter_riverpod: ^3.2.1
+
+  # Core PDF Rendering Engine
+  pdfrx: ^2.2.24
+
+  # Native System Integration
+  file_picker: ^10.3.10
+  path_provider: ^2.1.5
+  cupertino_icons: ^1.0.8
+📖 Application Layout Overview
+Sidebar Panel: Handles document metadata extraction, showing the interactive table of contents. If no embedded chapters are discovered in the file metadata, it gracefully defaults to an informative empty-state view.
+
+Primary Viewer Stage: A high-fidelity document layout stage mapping pages smoothly with active zoom capability and page index tracking.
+
+Action Floating Bar: Quick action triggers allowing users to load new documents dynamically without restarting application states.
+
+📝 License
+This project is open-source and available under the MIT License.
