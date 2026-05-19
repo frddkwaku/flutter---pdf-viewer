@@ -40,3 +40,5 @@ Action Floating Bar: Quick action triggers allowing users to load new documents 
 
 📝 License
 This project is open-source and available under the MIT License.
+
+<img width="956" height="539" alt="Screenshot 2026-05-19 012645" src="https://github.com/user-attachments/assets/08879c3f-c19a-4ad5-8f9a-c6e2bc527252" />
